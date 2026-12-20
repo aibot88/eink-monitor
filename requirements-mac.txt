@@ -1,0 +1,5 @@
+mss>=9.0.0
+numpy>=1.24.0
+Pillow>=10.0.0
+# Optional for macOS built-in CGVirtualDisplay + Display #2 mouse-wheel interception:
+pyobjc-framework-Quartz>=10.0

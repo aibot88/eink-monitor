@@ -1,0 +1,19 @@
+# Runtime logs & PIDs
+logs/
+*.log
+*.pid
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Android build & signing secrets
+android_client/build/
+*.keystore
+*.jks
+
+# OS clutter
+.DS_Store
+Thumbs.db
